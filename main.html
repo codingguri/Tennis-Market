@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Tennis Market</title>
+        <link rel="stylesheet" href="./style.css" />
+    </head>
+    <body>
+        <header class="main-header">
+            <h2>Tennis Market</h2>
+            <div>
+                <p class="welcome-message">
+                    Welcome to Tennis Market!
+                    <br />
+                    Enjoy your shopping.
+                </p>
+                <a href="./orderlist.html">order_list</a>
+            </div>
+        </header>
+
+        <div class="container">
+            <!--Red Racket-->
+            <div class="racket">
+                <img
+                    class="racket-img"
+                    src="./img/redRacket.png"
+                    alt="redRacket"
+                />
+                <p class="racket-name">Red Racket</p>
+                <button
+                    class="racket-button"
+                    onclick="location.href='/order?productId=1'"
+                >
+                    Order
+                </button>
+            </div>
+
+            <!--Blue Racket-->
+            <div class="racket">
+                <img
+                    class="racket-img"
+                    src="./img/blueRacket.png"
+                    alt="blueRacket"
+                />
+                <p class="racket-name">Blue Racket</p>
+                <button
+                    class="racket-button"
+                    onclick="location.href='/order?productId=2'"
+                >
+                    Order
+                </button>
+            </div>
+
+            <!--Black Racket-->
+            <div class="racket">
+                <img
+                    class="racket-img"
+                    src="./img/blackRacket.png"
+                    alt="blackRacket"
+                />
+                <p class="racket-name">Black Racket</p>
+                <button
+                    class="racket-button"
+                    onclick="location.href='/order?productId=3'"
+                >
+                    Order
+                </button>
+            </div>
+        </div>
+    </body>
+</html>
